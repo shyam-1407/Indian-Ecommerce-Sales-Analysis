@@ -14,7 +14,6 @@ This project analyzes Indian e-commerce sales data using Python, Pandas and Matp
 ## Tools and Technologies
 - Python
 - Pandas
-- NumPy
 - Matplotlib
 - VS Code
 
