@@ -84,25 +84,25 @@ This project demonstrates practical data analytics skills, including data cleani
 ## Visualizations
 
 ### Category-wise Revenue
-![Category Revenue](visualizations/category_revenue.png)
+![Category Revenue](category_revenue.png)
 
 ### Top 5 Products by Revenue
-![Product Revenue](visualizations/product_revenue.png)
+![Product Revenue](product_revenue.png)
 
 ### Category-wise Profit
-![Category Profit](visualizations/category_profit.png)
+![Category Profit](category_profit.png)
 
 ### Monthly Revenue
-![Monthly Revenue](visualizations/monthly_revenue.png)
+![Monthly Revenue](monthly_revenue.png)
 
 ### Monthly Profit
-![Monthly Profit](visualizations/monthly_profit.png)
+![Monthly Profit](monthly_profit.png)
 
 ### State-wise Revenue
-![State Revenue](visualizations/state_revenue.png)
+![State Revenue](state_revenue.png)
 
 ### Payment Method Revenue
-![Payment Revenue](visualizations/payment_revenue.png)
+![Payment Revenue](payment_revenue.png)
 
 ### Average Delivery Days
-![Delivery Days](visualizations/delivery_days.png)
+![Delivery Days](delivery_days.png)
